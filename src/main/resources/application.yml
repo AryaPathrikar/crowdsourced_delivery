@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: crowd-delivery
+  
+  # PostgreSQL Configuration
+  datasource:
+    url: jdbc:postgresql://localhost:5432/crowd_delivery_db
+    username: crowd_user
+    password: password
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update  # Automatically creates/updates tables based on entities
+    show-sql: true  # Shows SQL queries in console (useful for debugging)
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true  # Formats SQL for better readability
+  
+  sql:
+    init:
+      mode: always  # Runs data.sql on startup (if file exists)
+
+server:
+  port: 8080
+
+jwt:
+  secret: yourSecretKeyShouldBeAtLeast256BitsLongForHS512AlgorithmMakeItLongerForProduction
+  expiration: 86400000  # 24 hours in milliseconds
+

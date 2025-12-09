@@ -1,0 +1,53 @@
+.delivery-map-container {
+  margin: 20px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.map-info-panel {
+  display: flex;
+  gap: 20px;
+  padding: 15px 20px;
+  background: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.map-info-panel .info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.map-info-panel .info-label {
+  font-size: 12px;
+  color: #6b7280;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.map-info-panel .info-value {
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.map-loading {
+  padding: 40px;
+  text-align: center;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.map-loading .map-info {
+  margin-top: 15px;
+  color: #6b7280;
+  font-size: 14px;
+  text-align: left;
+  display: inline-block;
+}
+
+.leaflet-container {
+  border-radius: 0 0 8px 8px;
+}
+
